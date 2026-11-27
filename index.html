@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="قصة ياسين المعروف باسم Yaso-kun، صانع محتوى ألعاب إلكترونية من مصر بدأ رحلته عام 2024.">
+  <meta name="theme-color" content="#09090d">
+  <title>Yaso-kun | رحلة صانع محتوى Gaming</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Orbitron:wght@500;600;700;800&display=swap');
+    :root{--bg:#09090d;--panel:#111118;--panel2:#171720;--red:#e32945;--red2:#ff5269;--white:#f5f4f6;--muted:#aaa8b2;--line:rgba(255,255,255,.09);--max:1120px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 85% 0%,rgba(227,41,69,.15),transparent 34%),var(--bg);color:var(--white);font-family:'Cairo',sans-serif;line-height:1.9}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    .topbar{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;position:relative;z-index:2;background:rgba(9,9,13,.78);backdrop-filter:blur(12px)}
+    .nav{display:flex;justify-content:space-between;align-items:center;gap:24px}
+    .brand{direction:ltr;font-family:Orbitron,sans-serif;font-weight:800;letter-spacing:1.5px;font-size:20px}
+    .brand span{color:var(--red2)}
+    .navlinks{display:flex;gap:25px;color:#d0cdd4;font-size:14px}
+    .navlinks a:hover{color:var(--red2)}
+    .hero{padding:88px 0 76px;position:relative;overflow:hidden}
+    .hero:before{content:"";position:absolute;width:460px;height:460px;border:1px solid rgba(227,41,69,.18);border-radius:50%;left:-180px;top:-170px;box-shadow:0 0 0 45px rgba(227,41,69,.025),0 0 0 90px rgba(227,41,69,.02)}
+    .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:54px;align-items:center;position:relative}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;color:#ff8798;font-size:13px;font-weight:700;letter-spacing:.4px}
+    .dot{width:8px;height:8px;background:var(--red);border-radius:50%;box-shadow:0 0 14px var(--red)}
+    h1{font-size:clamp(42px,6vw,76px);line-height:1.16;margin:18px 0 18px;font-weight:900}
+    h1 .latin{display:block;direction:ltr;text-align:right;color:var(--red2);font-family:Orbitron,sans-serif;font-size:.72em;letter-spacing:1px}
+    .lead{font-size:18px;color:#c4c1ca;max-width:650px;margin:0 0 28px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 21px;border-radius:10px;font-weight:800;font-size:14px;transition:.2s}
+    .btn-primary{background:linear-gradient(135deg,var(--red),#a9112a);box-shadow:0 10px 30px rgba(227,41,69,.22)}
+    .btn-primary:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(227,41,69,.34)}
+    .btn-ghost{border:1px solid var(--line);background:rgba(255,255,255,.035)}
+    .btn-ghost:hover{border-color:rgba(255,82,105,.55)}
+    .cover{min-height:390px;border-radius:22px;border:1px solid rgba(255,255,255,.12);background:#111118;position:relative;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;box-shadow:0 28px 80px rgba(0,0,0,.4)}
+    .cover-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 34%;opacity:.96}
+    .cover:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,8,12,.02) 25%,rgba(8,8,12,.28) 55%,rgba(8,8,12,.96) 100%)}
+    .cover-mark{position:relative;text-align:center;z-index:1;padding:0 15px 42px;text-shadow:0 2px 18px #000}
+    .cover-mark .monogram{font-family:Orbitron,sans-serif;font-size:clamp(40px,7vw,68px);font-weight:800;line-height:1;color:white;text-shadow:0 0 35px rgba(255,82,105,.35)}
+    .cover-mark .monogram span{color:var(--red2)}
+    .cover-mark p{font-size:10px;letter-spacing:3px;color:#fff;margin:12px 0 0;direction:ltr}
+    .cover-tag{position:absolute;top:16px;right:18px;z-index:2;color:#fff;font-size:12px;background:rgba(9,9,13,.58);border:1px solid rgba(255,255,255,.18);padding:5px 11px;border-radius:30px;backdrop-filter:blur(8px)}
+    .meta{display:flex;gap:18px;flex-wrap:wrap;color:#aaa6b0;font-size:13px;margin-top:27px}
+    .meta span{display:flex;align-items:center;gap:7px}
+    .section{padding:72px 0;border-top:1px solid var(--line)}
+    .section-head{margin-bottom:28px}
+    .kicker{color:var(--red2);font-size:12px;font-weight:800;letter-spacing:1.5px}
+    h2{font-size:clamp(27px,4vw,39px);margin:5px 0 0;line-height:1.35}
+    .article-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:42px;align-items:start}
+    .article{background:linear-gradient(145deg,rgba(255,255,255,.035),rgba(255,255,255,.012));border:1px solid var(--line);border-radius:18px;padding:clamp(22px,4vw,42px)}
+    .article p{color:#c8c5ce;margin:0 0 19px;font-size:16px}
+    .article h3{font-size:21px;margin:32px 0 10px;color:#fff}
+    .article .intro{font-size:19px;color:#eeeaf0;font-weight:600}
+    .side-card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:23px;position:sticky;top:24px}
+    .side-card h3{margin:0 0 14px;font-size:17px}
+    .fact{padding:11px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;font-size:13px}
+    .fact:last-child{border:0}.fact span:first-child{color:var(--muted)}.fact strong{font-weight:700}
+    .games{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .game{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 17px;min-height:145px;transition:.2s}
+    .game:hover{transform:translateY(-4px);border-color:rgba(227,41,69,.55)}
+    .game .num{font-family:Orbitron,sans-serif;color:var(--red2);font-size:12px}
+    .game h3{margin:12px 0 4px;font-size:18px}
+    .game p{margin:0;color:var(--muted);font-size:12px}
+    .quote{border-right:3px solid var(--red);padding:12px 20px;margin:30px 0 0;color:#f0dce0;font-size:18px;font-weight:700;background:linear-gradient(90deg,transparent,rgba(227,41,69,.08))}
+    .closing{background:linear-gradient(110deg,rgba(227,41,69,.16),rgba(255,255,255,.025));border:1px solid rgba(227,41,69,.24);border-radius:20px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .closing h2{font-size:26px}.closing p{color:#c5c0c9;margin:8px 0 0}
+    footer{padding:28px 0;color:#898590;font-size:12px;border-top:1px solid var(--line);text-align:center}
+    footer strong{color:#ddd}
+    @media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:30px}.cover{min-height:270px}.article-grid{grid-template-columns:1fr}.side-card{position:static}.games{grid-template-columns:repeat(2,1fr)}.navlinks{gap:12px}.hero{padding:62px 0}}
+    @media(max-width:520px){.wrap{width:min(100% - 28px,var(--max))}.topbar{height:auto;padding:16px 0}.nav{align-items:flex-start;flex-direction:column;gap:10px}.navlinks{width:100%;justify-content:space-between;font-size:12px}.lead{font-size:16px}.games{grid-template-columns:1fr 1fr}.game{padding:15px 12px}.closing{align-items:flex-start;flex-direction:column}.meta{gap:10px}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Yaso-kun home">YASO<span>-KUN</span></a>
+      <nav class="navlinks" aria-label="التنقل الرئيسي">
+        <a href="#story">قصتي</a><a href="#games">الألعاب</a><a href="#future">طموحي</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow"><i class="dot"></i> صانع محتوى ألعاب إلكترونية من مصر</div>
+          <h1>حكاية شغف..<span class="latin">YASO-KUN</span></h1>
+          <p class="lead">ياسين، صانع محتوى مصري اختار يحوّل حبه للألعاب إلى رحلة على YouTube بدأت عام 2024، وما زال يطوّر تجربته ويشق طريقه في عالم الجيمينج.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#story">اقرأ قصتي <span aria-hidden="true">←</span></a>
+            <a class="btn btn-ghost" href="#games">اكتشف الألعاب</a>
+          </div>
+          <div class="meta">
+            <span>◈ مصر</span><span>◈ بداية الرحلة: 2024</span><span>◈ Gaming Creator</span>
+          </div>
+        </div>
+        <div class="cover" role="img" aria-label="الصورة الرمزية الخاصة بـ Yaso-kun">
+          <img class="cover-photo" src="avatar.jpg" alt="الصورة الرمزية لشخصية Yaso-kun">
+          <div class="cover-tag">ملف تعريفي | صانع محتوى</div>
+          <div class="cover-mark">
+            <div class="monogram">YASO<span>-</span>KUN</div>
+            <p>GAMING • STORIES • ADVENTURE</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="story">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">THE STORY</div><h2>من هو Yaso-kun؟</h2></div>
+        <div class="article-grid">
+          <article class="article">
+            <p class="intro">في عالم الألعاب الإلكترونية، لكل لاعب حكايته، ولكل صانع محتوى طريقته في مشاركة شغفه. ومن هنا بدأت حكاية ياسين، المعروف على الإنترنت باسم Yaso-kun.</p>
+            <p>من مصر، بدأ ياسين رحلته في صناعة ونشر محتوى الألعاب عبر YouTube عام 2024. كانت البداية خطوة نحو مساحة يقدر فيها يشارك اهتمامه بعالم الجيمينج، ويقدم للجمهور تجاربه مع الألعاب المختلفة.</p>
+            <h3>بداية الرحلة في 2024</h3>
+            <p>لم تكن صناعة المحتوى بالنسبة لياسين مجرد تسجيل للعب؛ بل تجربة مستمرة يتعلم خلالها ويطوّر أسلوبه ويكتشف ما يمكن أن يقدمه لجمهوره. ومع كل فيديو جديد، يواصل بناء هويته كصانع محتوى، واضعًا نصب عينيه هدفًا واضحًا: الاستمرار والتقدم.</p>
+            <h3>عالم ألعاب متنوع</h3>
+            <p>يحب Yaso-kun التنقل بين عوالم وتجارب مختلفة؛ من الإبداع والاستكشاف في Minecraft، إلى المنافسة في Free Fire، وأجواء الأكشن في Call of Duty، مرورًا بعالم Mafia، إلى جانب ألعاب أخرى. هذا التنوع يمنح القناة مساحة لتجارب متعددة بدلًا من الالتزام بنوع واحد فقط.</p>
+            <h3 id="future">الطموح: خطوة وراء خطوة</h3>
+            <p>ما زالت الرحلة مستمرة، وما زال أمام Yaso-kun الكثير ليقدمه ويتعلمه. طموحه هو تطوير جودة المحتوى، وتوسيع مجتمع المتابعين، وصناعة مساحة تجمع محبي الألعاب حول تجارب ممتعة ومتنوعة.</p>
+            <p>فالنجاح في صناعة المحتوى لا يأتي في يوم واحد؛ إنه رحلة من التجربة والتعلم والاستمرارية. وياسين يعتبر أن كل بداية صغيرة يمكن أن تكون أول خطوة نحو شيء أكبر.</p>
+            <div class="quote">«دي مجرد البداية… ولسه الرحلة مكملة.»</div>
+          </article>
+          <aside class="side-card">
+            <h3>بطاقة تعريف</h3>
+            <div class="fact"><span>الاسم</span><strong>ياسين</strong></div>
+            <div class="fact"><span>اسم القناة</span><strong dir="ltr">Yaso-kun</strong></div>
+            <div class="fact"><span>الدولة</span><strong>مصر 🇪🇬</strong></div>
+            <div class="fact"><span>المجال</span><strong>Gaming</strong></div>
+            <div class="fact"><span>بداية النشر</span><strong>2024</strong></div>
+            <div class="fact"><span>نوع المحتوى</span><strong>ألعاب متنوعة</strong></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="games">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">THE GAMES</div><h2>عوالم مختلفة.. وشغف واحد</h2></div>
+        <div class="games">
+          <div class="game"><div class="num">01 / SANDBOX</div><h3>Minecraft</h3><p>بناء، استكشاف ومغامرات بلا حدود.</p></div>
+          <div class="game"><div class="num">02 / BATTLE</div><h3>Free Fire</h3><p>منافسة وتحديات مليئة بالحماس.</p></div>
+          <div class="game"><div class="num">03 / ACTION</div><h3>Call of Duty</h3><p>أجواء الأكشن وتجارب التصويب.</p></div>
+          <div class="game"><div class="num">04 / STORY</div><h3>Mafia</h3><p>قصص وشخصيات وعوالم مفتوحة.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="closing">
+          <div><div class="kicker">THE JOURNEY CONTINUES</div><h2>تابع رحلة Yaso-kun</h2><p>المشوار بدأ في 2024، والقادم مساحة جديدة للتجربة والتطور.</p></div>
+          <a class="btn btn-primary" href="#home" aria-label="العودة إلى بداية الصفحة">العودة للأعلى ↑</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap"><strong dir="ltr">YASO-KUN</strong> · صفحة تعريفية عن صانع محتوى ألعاب من مصر · جميع الحقوق محفوظة لصاحب الصفحة</div>
+  </footer>
+</body>
+</html>
